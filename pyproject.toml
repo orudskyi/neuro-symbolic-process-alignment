@@ -1,0 +1,15 @@
+[project]
+name = "code-snippet"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.2.9",
+    "langchain-google-genai>=4.2.0",
+    "langchain-openai>=1.1.7",
+    "langgraph>=1.0.8",
+    "lxml>=6.0.2",
+    "pm4py>=2.7.19.7",
+    "python-dotenv>=1.2.1",
+]
